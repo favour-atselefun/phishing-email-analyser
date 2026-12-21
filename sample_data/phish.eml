@@ -1,0 +1,10 @@
+From: Microsoft Security <alert@micros0ft-verify.example>
+Reply-To: help@secure-login.example
+Return-Path: <bounce@mailer.example>
+Subject: Urgent: unusual activity - verify your account immediately
+Authentication-Results: mx.example; spf=fail; dkim=fail; dmarc=fail
+Content-Type: text/plain; charset=utf-8
+
+Dear customer, unusual activity was detected. Your account suspended unless
+you confirm your password now. Act now: https://microsoft.com@203.0.113.99/login
+or https://bit.ly/3example

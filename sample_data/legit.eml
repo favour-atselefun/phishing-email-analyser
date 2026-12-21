@@ -1,0 +1,7 @@
+From: University Library <library@university.example.ac.uk>
+Subject: Your reserved book is ready
+Authentication-Results: mx.example; spf=pass; dkim=pass; dmarc=pass
+Content-Type: text/plain; charset=utf-8
+
+Hello, the book you reserved is ready to collect from the front desk.
+Details: https://library.university.example.ac.uk/reservations
